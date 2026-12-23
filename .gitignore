@@ -6,3 +6,6 @@
 fp-info-cache
 *-backups/
 *.bak
+
+# Removido do repositório a pedido da Line (2026-12-22)
+scripts/
