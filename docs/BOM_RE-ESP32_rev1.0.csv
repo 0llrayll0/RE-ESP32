@@ -1,0 +1,31 @@
+﻿Referências,Qtd,Valor,Fabricante,MPN,Footprint,Descrição
+J1,1,USB-C,GCT,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Receptáculo USB-C 2.0 16 pinos
+F1,1,1.1A/16V,Littelfuse,1812L110/16DR,Fuse:Fuse_1812_4532Metric,"PTC rearmável, Ih 1,1 A, It 1,95 A, 16 V, 1812"
+D1,1,SMF5.0A,Littelfuse,SMF5.0A,Diode_SMD:D_SOD-123F,"TVS unidirecional 5 V, 200 W, SOD-123F"
+C2 C4 C7 C9 C11,5,100nF,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,C 0603 X7R 50 V
+D2,1,SS34,onsemi,SS34,Diode_SMD:D_SMA,"Schottky 3 A 40 V, SMA (bloqueio de retorno)"
+U4,1,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,Proteção ESD para USB 2.0
+R1 R2,2,5.1k,Yageo,RC0603FR-075K1L,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+R3,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+C1,1,4.7nF,Murata,GRM188R71H472KA01D,Capacitor_SMD:C_0603_1608Metric,C 0603 X7R 50 V
+U3,1,AP7361C-33E,Diodes Inc.,AP7361C-33E-13,Package_TO_SOT_SMD:SOT-223-3_TabPin2,"LDO 3,3 V 1 A SOT-223 (1=IN 2=GND 3=OUT)"
+C3 C5 C6 C8,4,4.7uF,Murata,GRM188R61A475KE15D,Capacitor_SMD:C_0603_1608Metric,C 0603 X5R 10 V
+R10 R6 R11,3,1k,Yageo,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+D3,1,PWR verde,Lite-On,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,LED verde 0603
+U2,1,CP2102N-A02-GQFN24,Silicon Labs,CP2102N-A02-GQFN24R,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,Ponte USB-UART
+R4,1,22.1k,Yageo,RC0603FR-0722K1L,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+R5,1,47.5k,Yageo,RC0603FR-0747K5L,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+R14,1,470,Yageo,RC0603FR-07470RL,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+R15,1,0,Yageo,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,Jumper 0 ohm 0603
+R7 R8 R9,3,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+Q1 Q2,2,MMBT3904,onsemi,MMBT3904LT1G,Package_TO_SOT_SMD:SOT-23,NPN SOT-23
+C12,1,1uF,Murata,GRM188R61C105KA93D,Capacitor_SMD:C_0603_1608Metric,C 0603 X5R 16 V
+SW1 SW2,2,BOOT / RESET,Alps Alpine,SKQGABE010,Button_Switch_SMD:SW_SPST_SKQG_WithoutStem,"Chave tátil SMD 5,2 x 5,2 mm"
+U1,1,ESP32-WROOM-32E-N4,Espressif,ESP32-WROOM-32E-N4,RF_Module:ESP32-WROOM-32D,"Módulo Wi-Fi/BLE, antena PCB, 4 MB (land pattern comum ao 32D)"
+C10,1,22uF,Murata,GRM21BR61A226ME51L,Capacitor_SMD:C_0805_2012Metric,C 0805 X5R 10 V
+D4,1,STATUS amarelo,Lite-On,LTST-C190KSKT,LED_SMD:LED_0603_1608Metric,"LED amarelo 0603 (atividade, GPIO2)"
+R12 R13,2,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,"Resistor 1% 0,1 W 0603"
+J2 J3,2,HEADER ESQ / HEADER DIR,Adam Tech,PH1-16-UA,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical,"Barra de pinos 1x16 2,54 mm"
+J4 J5,2,I2C / UART2,JST,B4B-PH-K-S,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,"Conector JST PH 4 vias, 2,0 mm"
+J6,1,SPI,JST,B6B-PH-K-S,Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,"Conector JST PH 6 vias, 2,0 mm"
+J7 J8,2,SENSOR 1 / SENSOR 2,JST,B3B-PH-K-S,Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical,"Conector JST PH 3 vias, 2,0 mm"

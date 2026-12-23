@@ -1,0 +1,8 @@
+# KiCad local history (repo git próprio)
+.history/
+# Lock files do KiCad (aberto agora)
+*.lck
+# Cache local
+fp-info-cache
+*-backups/
+*.bak
