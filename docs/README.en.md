@@ -4,12 +4,6 @@
 
 ESP32-WROOM-32E development board by Ray Electronics, designed in KiCad 7. It measures 60 × 75 mm and has USB-C (CP2102N with auto-reset), 3V3 from a 1 A LDO, GPIO pin headers and JST PH connectors for I²C, SPI, UART2 and two sensors.
 
-**Warning:** the PCB only has component placement, with no traces or copper pours. Do not manufacture this version.
-
-[![Perspective view](3d/STEP_perspectiva.png)](3d/RE-ESP32.step)
-
-[![Top view](3d/STEP_topo.png)](3d/RE-ESP32.step)
-
 ## Power
 
 ```mermaid
