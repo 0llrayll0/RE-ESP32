@@ -4,12 +4,6 @@
 
 Placa de desarrollo de Ray Electronics con ESP32-WROOM-32E, diseñada en KiCad 7. Mide 60 × 75 mm y tiene USB-C (CP2102N con auto-reset), 3V3 mediante un LDO de 1 A, tiras de pines con los GPIO y conectores JST PH para I²C, SPI, UART2 y dos sensores.
 
-**Atención:** la PCB solo tiene la colocación de los componentes, sin pistas ni planos de cobre. No fabriques esta versión.
-
-[![Vista en perspectiva](3d/STEP_perspectiva.png)](3d/RE-ESP32.step)
-
-[![Vista superior](3d/STEP_topo.png)](3d/RE-ESP32.step)
-
 ## Alimentación
 
 ```mermaid
